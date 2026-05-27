@@ -1,0 +1,110 @@
+# Fill in remaining [brackets] before/during implementation.
+
+project:
+  client_name: "Nick Oakley"
+  business_name: "SOVENROC LLC"
+  book_title: "Hire Freelancers, Build Faster"
+  book_subtitle: "How to use freelancers to build products faster, complete projects, and get more done without burning yourself out"
+  framework: "MINDSET SHIFT > PREPARE > POST > FILTER > HIRE > SCALE"
+  budget_usd: 200
+  timeline_days: 7  # chat award; job post said 5 — confirm with client
+
+systeme:
+  workspace_subdomain: "nickhoakley.systeme.io"   # default URL until custom domain live
+  dashboard: "https://systeme.io/dashboard"
+
+domain:
+  root: "sovenroc.com"
+  www: "www.sovenroc.com"
+  registrar: "Namecheap"
+  namecheap_access: "Advanced DNS only (email forwarding not granted)"
+
+urls:
+  homepage: "https://www.sovenroc.com"
+  free_course_enroll: "https://www.sovenroc.com/free-course"   # QR target
+  lead_magnet_optin: "https://www.sovenroc.com/bonus-template"
+  thank_you: "https://www.sovenroc.com/thank-you"
+  # Use while DNS propagates (replace paths after funnels are published):
+  staging_homepage: "https://nickhoakley.systeme.io"
+
+branding:
+  primary_color: "#1a365d"         # dark blue (book cover)
+  accent_color: "#d4af37"          # gold (logo + cover)
+  text_light: "#ffffff"
+  font_heading: "Montserrat"
+  font_body: "Open Sans"
+  logo_path: "docs/logo mockup.jpg"           # temporary — client sending final logo
+  book_cover_path: "docs/front.jpg"
+
+course:
+  name: "Free Work Page Templates — Hire Freelancers, Build Faster"
+  slug: "free-course"
+  access_type: "full"
+  price: 0
+  combined_pdf: "docs/Free_Course_14_Templates_One_Page_Each(updated) (1).pdf"
+
+  modules:
+    - name: "Welcome — Start Here"
+      lectures:
+        - name: "Welcome, Book Readers"
+          type: "video"
+          notes: "Placeholder until client video ready"
+        - name: "How to Use Your Work Pages"
+          type: "text"
+
+    - name: "Chapter Work Page Templates"
+      lectures:
+        - { name: "Chapter 8 — Start with the business result", file: "docs/Chapter 8.pdf" }
+        - { name: "Chapter 9 — Do your homework first", file: "docs/Chapter 9.pdf" }
+        - { name: "Chapter 10 — Use AI to think more clearly", file: "docs/Chapter 10.pdf" }
+        - { name: "Chapter 11 — How to Write a Strong Title", file: "docs/Chapter 11.pdf" }
+        - { name: "Chapter 12 — How to write the first paragraph", file: "docs/Chapter 12.pdf" }
+        - { name: "Chapter 13 — Full project description", file: "docs/Chapter 13.pdf" }
+        - { name: "Chapter 14 — Simple and Effective descriptions", file: "docs/Chapter 14.pdf" }
+        - { name: "Chapter 15 — Screenshots and Videos", file: "docs/Chapter 15.pdf" }
+        - { name: "Chapter 18 — Communicate During the Project", file: "docs/Chapter 18.pdf" }
+        - { name: "Chapter 19 — Legal and business basics", file: "docs/Chapter 19.pdf" }
+        - { name: "Chapter 22 — Filtering Questions", file: "docs/Chapter 22.pdf" }
+        - { name: "Chapter 28 — How to Compare Freelancers", file: "docs/Chapter 28.pdf" }
+        - { name: "Chapter 29 — How to Choose the Best Fit", file: "docs/Chapter 29.pdf" }
+        - { name: "Chapter 34 — Scale and Build a Team Bench", file: "docs/Chapter 34.pdf" }
+
+    - name: "Bonus Downloads"
+      lectures:
+        - name: "All 14 Templates — One PDF"
+          file: "docs/Free_Course_14_Templates_One_Page_Each(updated) (1).pdf"
+        - name: "Bonus Template (coming soon)"
+          type: "download"
+          notes: "Client delivering 15th template"
+
+email_funnel:
+  name: "Book Buyer Bonus Template"
+  slug: "bonus-template"
+  lead_magnet_filename: "TBD — 15th template from client"
+  tag_on_subscribe: "book-lead-magnet"
+  list_name: "Book Buyers"
+
+analytics:
+  google_analytics_id: "G-XXXXXXXXXX"
+
+payments:
+  provider: "stripe"
+  currency: "USD"
+  test_mode: true
+
+team:
+  owner_email: "[client email — ask]"
+  freelancer_email: "[your email]"
+  second_admin_email: "[TBD]"
+  second_admin_role: "assistant"
+
+legal:
+  contact_email: "support@sovenroc.com"
+  business_address: "SOVENROC LLC — [ask client for address]"
+  last_updated: "2026-05-27"
+
+assets_pending:
+  - "Final logo file (mockup provided)"
+  - "system.txt — homepage and template page copy"
+  - "15th template PDF for email lead magnet"
+  - "Site graphics and videos (client still working on some)"
